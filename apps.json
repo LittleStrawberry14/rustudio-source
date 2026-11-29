@@ -20,6 +20,16 @@
       "versions": [
         {
           "version": "0.7.2",
+          "buildVersion": "3",
+          "date": "2026-11-29T18:00:28.000000+00:00",
+          "localizedDescription": "Version 0.7.2 (build 3): status bar hidden in-app so the top menu bar (File, Edit, Plugins, Test) receives taps; Roblox sign-in now persists on iOS (session stored in a private mode-600 file in the app sandbox instead of the Keychain, which refused writes); touch camera controls: drag on empty space to orbit, pinch to zoom, taps and part drags unchanged.",
+          "downloadURL": "https://github.com/LittleStrawberry14/rustudio-source/releases/download/ios-v0.7.2-3/Rustudio-0.7.2-b3.ipa",
+          "size": 28289167,
+          "minOSVersion": "17.0",
+          "beta": false
+        },
+        {
+          "version": "0.7.2",
           "buildVersion": "2",
           "date": "2026-11-29T17:34:35.000000+00:00",
           "localizedDescription": "Version 0.7.2 (build 2): native iPad support. The app now declares iPhone and iPad device families with a compiled launch screen, so it opens full screen on iPad (build 1 ran in an iPhone-sized compatibility window), multitasking is allowed, and the app icon is properly registered for iPhone and iPad.",
