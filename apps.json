@@ -20,6 +20,16 @@
       "versions": [
         {
           "version": "0.7.2",
+          "buildVersion": "4",
+          "date": "2026-11-29T18:38:21.000000+00:00",
+          "localizedDescription": "Fixes 'Operation not permitted' on all downloads (Studio content, assets, plugins now install into the iOS Library folders) and adds real file dialogs for Open, Save As and Export.",
+          "downloadURL": "https://github.com/LittleStrawberry14/rustudio-source/releases/download/ios-v0.7.2-4/Rustudio-0.7.2-b4.ipa",
+          "size": 28308192,
+          "minOSVersion": "17.0",
+          "beta": false
+        },
+        {
+          "version": "0.7.2",
           "buildVersion": "3",
           "date": "2026-11-29T18:00:28.000000+00:00",
           "localizedDescription": "Version 0.7.2 (build 3): status bar hidden in-app so the top menu bar (File, Edit, Plugins, Test) receives taps; Roblox sign-in now persists on iOS (session stored in a private mode-600 file in the app sandbox instead of the Keychain, which refused writes); touch camera controls: drag on empty space to orbit, pinch to zoom, taps and part drags unchanged.",
