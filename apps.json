@@ -59,6 +59,32 @@
           "version": "0.7.2"
         }
       ]
+    },
+    {
+      "name": "Rustudio Mobile",
+      "bundleIdentifier": "cyou.lilberry.rustudio-mobile",
+      "developerName": "LittleStrawberry",
+      "subtitle": "The touch-first Roblox Studio, on iPad",
+      "localizedDescription": "A native iOS port of rustudio-org/rustudio-mobile, the touch-first Roblox Studio written in Rust. Same engine as the desktop port, with the Mobile UI designed for touch: open, edit and play places with real Luau (interpreter build, no JIT), physics and rendering, on iOS 17 and 18. First build: expect rough edges, especially around the on-screen keyboard.",
+      "iconURL": "https://raw.githubusercontent.com/LittleStrawberry14/rustudio-source/main/icon.png",
+      "tintColor": "#e2231a",
+      "category": "developer",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.0.17",
+          "buildVersion": "1",
+          "date": "2026-11-29T22:58:16.000000+00:00",
+          "localizedDescription": "First iOS build. Mobile UI on by default, sign-in via the file-backed session store, real Open/Save/Export document pickers, content and assets download into the iOS Library folders.",
+          "downloadURL": "https://github.com/LittleStrawberry14/rustudio-source/releases/download/mobile-ios-v0.0.17-1/RustudioMobile-0.0.17-b1.ipa",
+          "size": 28590118,
+          "minOSVersion": "17.0",
+          "beta": false
+        }
+      ]
     }
   ],
   "description": "SideStore source for the native iOS port of rippelz/rustudio (Roblox Studio in Rust) by LittleStrawberry14. New builds land here as they are released.",
