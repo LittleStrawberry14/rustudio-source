@@ -1,1 +1,56 @@
-{"apps":[{"appPermissions":{"entitlements":[],"privacy":{}},"bundleIdentifier":"cyou.lilberry.rustudio","category":"developer","developerName":"LittleStrawberry","iconURL":"https://raw.githubusercontent.com/LittleStrawberry14/rustudio-source/main/icon.png","localizedDescription":"A native iOS port of rippelz/rustudio, the Roblox Studio clone written in Rust (egui + wgpu on Metal). Open, edit and play .rbxl places with real Luau (interpreter build, no JIT), physics and rendering, on iOS 17 and 18. Early port: file dialogs are stubbed for now and sign-in is untested on device.","name":"Rustudio","screenshots":{"ipad":[],"iphone":[]},"subtitle":"Roblox Studio, in Rust, on iPad","tintColor":"#e2231a","versions":[{"beta":false,"buildVersion":"1","date":"2026-11-29T17:09:29.000000+00:00","downloadURL":"https://github.com/LittleStrawberry14/rustudio-source/releases/download/ios-v0.7.2-1/Rustudio-0.7.2.ipa","localizedDescription":"Version 0.7.2 (build 1): first iOS build of the port. Full workspace compiles, links and packages for aarch64-apple-ios; no-JIT Luau interpreter; file dialogs stubbed (return cancelled) pending a real iOS document picker. On-device launch is the test for this build.","minOSVersion":"17.0","size":28298194,"version":"0.7.2"}]}],"description":"SideStore source for the native iOS port of rippelz/rustudio (Roblox Studio in Rust) by LittleStrawberry14. New builds land here as they are released.","featuredApps":["cyou.lilberry.rustudio"],"iconURL":"https://raw.githubusercontent.com/LittleStrawberry14/rustudio-source/main/icon.png","identifier":"cyou.lilberry.rustudio-source","name":"Rustudio iOS (Berry builds)","news":[],"sourceURL":"https://raw.githubusercontent.com/LittleStrawberry14/rustudio-source/main/apps.json","subtitle":"Unsigned builds of the rustudio iOS port","tintColor":"#e2231a","website":"https://github.com/LittleStrawberry14/rustudio"}
+{
+  "apps": [
+    {
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "bundleIdentifier": "cyou.lilberry.rustudio",
+      "category": "developer",
+      "developerName": "LittleStrawberry",
+      "iconURL": "https://raw.githubusercontent.com/LittleStrawberry14/rustudio-source/main/icon.png",
+      "localizedDescription": "A native iOS port of rippelz/rustudio, the Roblox Studio clone written in Rust (egui + wgpu on Metal). Open, edit and play .rbxl places with real Luau (interpreter build, no JIT), physics and rendering, on iOS 17 and 18. Early port: file dialogs are stubbed for now and sign-in is untested on device.",
+      "name": "Rustudio",
+      "screenshots": {
+        "ipad": [],
+        "iphone": []
+      },
+      "subtitle": "Roblox Studio, in Rust, on iPad",
+      "tintColor": "#e2231a",
+      "versions": [
+        {
+          "version": "0.7.2",
+          "buildVersion": "2",
+          "date": "2026-11-29T17:34:35.000000+00:00",
+          "localizedDescription": "Version 0.7.2 (build 2): native iPad support. The app now declares iPhone and iPad device families with a compiled launch screen, so it opens full screen on iPad (build 1 ran in an iPhone-sized compatibility window), multitasking is allowed, and the app icon is properly registered for iPhone and iPad.",
+          "downloadURL": "https://github.com/LittleStrawberry14/rustudio-source/releases/download/ios-v0.7.2-2/Rustudio-0.7.2-b2.ipa",
+          "size": 28300967,
+          "minOSVersion": "17.0",
+          "beta": false
+        },
+        {
+          "beta": false,
+          "buildVersion": "1",
+          "date": "2026-11-29T17:09:29.000000+00:00",
+          "downloadURL": "https://github.com/LittleStrawberry14/rustudio-source/releases/download/ios-v0.7.2-1/Rustudio-0.7.2.ipa",
+          "localizedDescription": "Version 0.7.2 (build 1): first iOS build of the port. Full workspace compiles, links and packages for aarch64-apple-ios; no-JIT Luau interpreter; file dialogs stubbed (return cancelled) pending a real iOS document picker. On-device launch is the test for this build.",
+          "minOSVersion": "17.0",
+          "size": 28298194,
+          "version": "0.7.2"
+        }
+      ]
+    }
+  ],
+  "description": "SideStore source for the native iOS port of rippelz/rustudio (Roblox Studio in Rust) by LittleStrawberry14. New builds land here as they are released.",
+  "featuredApps": [
+    "cyou.lilberry.rustudio"
+  ],
+  "iconURL": "https://raw.githubusercontent.com/LittleStrawberry14/rustudio-source/main/icon.png",
+  "identifier": "cyou.lilberry.rustudio-source",
+  "name": "Rustudio iOS (Berry builds)",
+  "news": [],
+  "sourceURL": "https://raw.githubusercontent.com/LittleStrawberry14/rustudio-source/main/apps.json",
+  "subtitle": "Unsigned builds of the rustudio iOS port",
+  "tintColor": "#e2231a",
+  "website": "https://github.com/LittleStrawberry14/rustudio"
+}
